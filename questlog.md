@@ -11,3 +11,5 @@ Schließlich erreichte Markus einen versteckten Raum im Dungeon, in dem ein myst
 Erfrischt und gestärkt machte sich Markus auf den Weg, um die letzte Etappe seiner Quest zu erfüllen. Er kämpfte gegen eine Horde von untoten Kreaturen und bestand Prüfungen, die kaum ein anderer Held überlebt hätte.
 
 Markus hörte in der Ferne ein leises Klingeln. Vorsichtig folgte er dem Geräusch durch einen schmalen Gang und entdeckte eine alte, verfallene Steintreppe, die noch tiefer in das Dungeon führte.
+
+Am Fuße der Treppe stand Markus plötzlich einen Boss gegenüber. Der Kampf war kurz, aber heftig. Markus ging als Sieger hervor, erlitt jedoch leichte Verletzungen und entdeckte in der Nähe ein Schlüssel.
